@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exp 2: Pêndulo Simples</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="unifei_logo.png">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <img src="unifei_logo.png" alt="Logo UNIFEI" class="logo">
+            <div class="header-text">
+                <h1>Experimento 2: Pêndulo Simples</h1>
+                <h2>Gravidade e Movimento Harmônico Simples</h2>
+            </div>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Buscar...">
+            <div id="search-results"></div>
+        </div>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="planck.html">Exp. 1: Constante de Planck</a>
+        <a href="pendulo.html">Exp. 2: Pêndulo Simples</a>
+    </nav>
+
+    <main>
+        <div style="text-align: right; margin-bottom: 20px;">
+            <a href="https://docs.google.com/document/d/1N_Tbl_F5deCZ0H55qZFkuo7xSoKt2Y6M/edit" target="_blank" class="doc-link-btn">
+                📄 Acessar Relatório Completo (Google Docs)
+            </a>
+        </div>
+
+        <section>
+            <h3>Fundamentação Teórica</h3>
+            <p>Este experimento investigou as propriedades do <strong>Movimento Harmônico Simples (MHS)</strong> utilizando um pêndulo simples. O objetivo central foi determinar o valor da aceleração da gravidade local (g).</p>
+            
+            
+            <p><strong>Condição de Pequenos Ângulos:</strong> Realizamos a prática mantendo o ângulo de oscilação abaixo de 10°. Isso é fundamental para validar a aproximação sen(θ) ≅ θ, que lineariza a equação diferencial do movimento e garante o isocronismo das oscilações, onde o período depende apenas do comprimento do fio e da gravidade.</p>
+        </section>
+
+        <section>
+            <h3>Execução Experimental</h3>
+            <p>O setup consistiu em um suporte fixo, fio inextensível e uma massa pontual. Foram realizadas medições variando o comprimento do fio e registrando o período de oscilação.</p>
+            
+            <div class="media-placeholder">
+                <img src="equipamentospendulo.png" alt="Equipamentos do Experimento: Suporte, Massa e Trena" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 5px;">
+                <p><small>Montagem experimental com suporte, pêndulo e instrumentos de medição.</small></p>
+            </div>
+
+            <div class="media-placeholder">
+                <video autoplay muted loop playsinline class="vertical-video-constraint">
+                    <source src="video_pendulo.mp4" type="video/mp4">
+                    Seu navegador não suporta a tag de vídeo.
+                </video>
+                <p><small>Registro da oscilação para análise posterior.</small></p>
+            </div>
+        </section>
+
+        <section>
+            <h3>Método 1: Cronometragem Manual</h3>
+            <p>Medimos o tempo de 10 oscilações para diversos comprimentos de fio (<i>l</i>) e calculamos o período médio. Ao analisar a relação <i>T</i> = 2π√(<i>l</i>/<i>g</i>), plotamos o gráfico linearizado para encontrar <i>g</i>.</p>
+            
+            <div class="media-placeholder">
+                <img src="graficotempo.jpg" alt="Gráfico Tempo Médio vs Raiz do Comprimento" style="max-width: 400px; height: auto; display: block; margin: 0 auto; border-radius: 5px;">
+            </div>
+
+            <p class="formula">Resultado Manual: g = (9,2 ± 0,3) m/s²</p>
+            <p><em>Nota:</em> O erro associado ao tempo de reação humano ao acionar o cronômetro impactou a precisão deste resultado, gerando uma incerteza considerável.</p>
+        </section>
+
+        <section>
+            <h3>Método 2: Videoanálise (Tracker)</h3>
+            <p>Utilizamos o software <strong>Tracker</strong> para rastrear a posição da massa quadro a quadro. Isso eliminou o erro de reação humana e gerou centenas de pontos de dados.</p>
+            
+            <div class="media-placeholder">
+                <video autoplay muted loop playsinline style="width: 100%; max-width: 400px; height: auto; border-radius: 5px; display: block; margin: 0 auto;">
+                    <source src="video_pendulo_tracker.mp4" type="video/mp4">
+                    Seu navegador não suporta a tag de vídeo.
+                </video>
+                <p><small>Interface do software Tracker analisando o movimento.</small></p>
+            </div>
+
+            <p>Os dados foram ajustados por uma função cossenoide: <i>x</i>(<i>t</i>) = <i>A</i>cos(ω<i>t</i> + φ) + <i>C</i>. A partir da frequência angular ω = 5,436 rad/s, obtivemos:</p>
+            
+            <p class="formula">Resultado Tracker: <i>g</i> = (9,30 ± 0,03) m/s²</p>
+        </section>
+
+        <section>
+            <h3>Conclusão e Comparação</h3>
+            <p>Ao comparar os dois métodos com o valor de referência (<i>g</i> ≈ 9,78 m/s²), concluímos que:</p>
+            <ul>
+                <li>O <strong>Método de Videoanálise</strong> foi superior, apresentando uma incerteza uma ordem de grandeza menor (0,03) do que o método manual (0,3).</li>
+                <li>O método manual sofreu com erros sistemáticos e aleatórios humanos.</li>
+                <li>O uso de ferramentas computacionais como o Tracker e SciDavis provou ser essencial para obter resultados de alta precisão em física experimental.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Bacharelado em Ciência e Tecnologia (UNIFEI)</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

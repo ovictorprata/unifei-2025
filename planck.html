@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exp 1: Constante de Planck</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="unifei_logo.png">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <img src="unifei_logo.png" alt="Logo UNIFEI" class="logo">
+            <div class="header-text">
+                <h1>Experimento 1: Constante de Planck</h1>
+                <h2>Propriedades da Luz e Física Moderna</h2>
+            </div>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Buscar...">
+            <div id="search-results"></div>
+        </div>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="planck.html">Exp. 1: Constante de Planck</a>
+        <a href="pendulo.html">Exp. 2: Pêndulo Simples</a>
+    </nav>
+
+    <main>
+        <div style="text-align: right; margin-bottom: 20px;">
+            <a href="https://docs.google.com/document/d/1RrgsYDjI-73WV5SEsJQRuZ5RPtMbsv6E/edit" target="_blank" class="doc-link-btn">
+                📄 Acessar Relatório Completo (Google Docs)
+            </a>
+        </div>
+
+        <section>
+            <h3>Fundamentação Teórica</h3>
+            <p>O objetivo deste experimento foi determinar experimentalmente a <strong>Constante de Planck (h)</strong>, fundamental na mecânica quântica, utilizando a relação E = hf.</p>
+            
+            <p><strong>Semicondutores e LEDs:</strong> Utilizamos LEDs, que são junções PN. O funcionamento baseia-se na recombinação de elétrons e lacunas, liberando energia na forma de fótons.</p>
+            
+            <p>Quando polarizado diretamente, o LED só conduz corrente após superar uma tensão mínima, chamada de <em>Tensão de Corte (V_F)</em>.</p>
+        </section>
+
+        <section>
+            <h3>Execução Experimental</h3>
+            <p>O experimento consistiu em montar um circuito para variar a tensão sobre o LED e medir a corrente resultante. Utilizamos fonte, multímetros, painel de resistores e fios de conexão, conforme mostrado abaixo.</p>
+
+            <div class="media-placeholder">
+                <img src="equipamentos.png" alt="Equipamentos do Experimento: Fonte, Multímetros e Painel" style="max-width: 600px; height: auto; border-radius: 5px; display: block; margin: 0 auto;">
+                <p><small>Montagem do circuito com fonte de tensão e multímetros.</small></p>
+            </div>
+
+            <p>Além disso, utilizamos uma rede de difração para medir o comprimento de onda da luz emitida conforme o vídeo abaixo:</p>
+
+            <div class="media-placeholder">
+                <video autoplay muted loop playsinline class="vertical-video-constraint">
+                    <source src="video_planck.mp4" type="video/mp4">
+                    Seu navegador não suporta a tag de vídeo.
+                </video>
+                <p><small>Registro do LED em funcionamento.</small></p>
+            </div>
+        </section>
+
+        <section>
+            <h3>Análise Gráfica: Curva I x V</h3>
+            <p>Para determinar a tensão de corte (V_F), plotamos a curva da Corrente versus Tensão e realizamos uma linearização da região de condução.</p>
+            
+            <div class="media-placeholder">
+                <img src="graficocurvaled.png" alt="Gráfico da Curva Característica do LED I x V" style="max-width: 100%; height: auto; border-radius: 5px;">
+            </div>
+
+            <p><strong>Parâmetros da Linearização (Y = ax + b):</strong></p>
+            <ul>
+                <li>a = 106 ± 8</li>
+                <li>b = -300 ± 30</li>
+            </ul>
+            <p class="formula">Tensão de Corte Encontrada: V_F = (2,83 ± 0,04) V</p>
+        </section>
+
+        <section>
+            <h3>Óptica: Difração e Comprimento de Onda</h3>
+            <p>Utilizando uma rede de difração, medimos a distância entre a rede e o anteparo (D) e a posição do primeiro máximo de difração (x).</p>
+            
+            <div class="media-placeholder">
+                <img src="redededifracao_.jpg" alt="Experimento com Rede de Difração e Trena" style="max-width: 600px; height: auto; border-radius: 5px; display: block; margin: 0 auto;">
+                <p><small>Medição das distâncias D e x utilizando trena e rede de difração.</small></p>
+            </div>
+
+            <ul>
+                <li>Distância (D): 0,056 ± 0,005 m</li>
+                <li>Posição (x): 0,016 ± 0,005 m</li>
+            </ul>
+
+            <p class="formula">Comprimento de onda calculado: λ = (5,71 ± 0,2) x 10^-7 m</p>
+        </section>
+
+        <section>
+            <h3>Resultado Final: Constante de Planck</h3>
+            <p>Combinando a tensão de corte e o comprimento de onda através da equação eV_F = hc/λ, obtivemos:</p>
+
+            <div class="formula">
+                h_{exp} = (8,6 ± 0,3) x 10^-34 J.s
+            </div>
+
+            <p><strong>Conclusão:</strong> O valor encontrado apresenta a mesma ordem de grandeza do valor teórico (6,26 x 10^{-34} J.s), validando o método qualitativamente. A discrepância numérica deve-se principalmente à sensibilidade das medidas geométricas (x e D) e à dificuldade em determinar visualmente o limiar exato de condução do LED.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Bacharelado em Ciência e Tecnologia (UNIFEI)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

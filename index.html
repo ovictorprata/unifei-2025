@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Integrador - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="unifei_logo.png">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <img src="unifei_logo.png" alt="Logo UNIFEI" class="logo">
+            <div class="header-text">
+                <h1>4º Projeto Integrador - BCTec</h1>
+                <h2>UNIFEI - Polo Itabira</h2>
+            </div>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Buscar experimento, aluno ou termo...">
+            <div id="search-results"></div>
+        </div>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="planck.html">Exp. 1: Constante de Planck</a>
+        <a href="pendulo.html">Exp. 2: Pêndulo Simples</a>
+    </nav>
+
+    <main>
+        <section>
+            <h3>Nossa Equipe</h3>
+            <p>Bem-vindo ao portfólio do nosso grupo. Abaixo apresentamos os resultados dos experimentos de Física Experimental avançada.</p>
+            
+            <div class="media-placeholder" style="max-width: 600px; margin: 0 auto; border: none; padding: 0;">
+                <p><strong>Equipe</strong></p>
+                <img src="equipe.jpg" alt="Foto da equipe: Patrini, Victor e Christiano" style="width:100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <p style="margin-top:10px; font-style: italic;">
+                    <strong>Alunos:</strong> Patrini Dantas de Melo, Victor de Sousa Prata, Christiano Henrique Pires Lacerda.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h3>Experimentos Realizados</h3>
+            <p>Clique nos cartões abaixo para ver os detalhes completos, cálculos e conclusões de cada prática.</p>
+
+            <div class="experiments-grid">
+                
+                <div class="experiment-card">
+                    <h4>Constante de Planck</h4>
+                    
+                    <div class="card-media">
+                        <p style="color:#888;"><img src="planck.jpg" alt=""></p>
+                    </div>
+
+                    <p>Determinação experimental da constante de Planck utilizando a tensão de corte de LEDs coloridos e difração da luz.</p>
+                    
+                    <a href="planck.html" class="card-btn">Ver Relatório Completo &rarr;</a>
+                </div>
+
+                <div class="experiment-card">
+                    <h4>Pêndulo Simples</h4>
+                    
+                    <div class="card-media">
+                        <p style="color:#888;"><img src="pendulo.png" alt=""></p>
+                    </div>
+
+                    <p>Análise do Movimento Harmônico Simples e cálculo da gravidade via métodos manuais e videoanálise (Tracker).</p>
+                    
+                    <a href="pendulo.html" class="card-btn">Ver Relatório Completo &rarr;</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contato">
+            <h3>Fale Conosco</h3>
+            <p>Entre em contato com os membros da equipe através dos emails institucionais:</p>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h4>Christiano Lacerda</h4>
+                    <p>d2024007860@unifei.edu.br</p>
+                    <a href="mailto:d2024007860@unifei.edu.br">Enviar Email</a>
+                </div>
+
+                <div class="contact-card">
+                    <h4>Patrini Dantas</h4>
+                    <p>d2024008106@unifei.edu.br</p>
+                    <a href="mailto:d2024008106@unifei.edu.br">Enviar Email</a>
+                </div>
+
+                <div class="contact-card">
+                    <h4>Victor Prata</h4>
+                    <p>d2024007790@unifei.edu.br</p>
+                    <a href="mailto:d2024007790@unifei.edu.br">Enviar Email</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Bacharelado em Ciência e Tecnologia (UNIFEI)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
